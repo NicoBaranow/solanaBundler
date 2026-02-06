@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "target": "esnext",
+    "module": "commonjs",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "moduleResolution": "node",
+    "resolveJsonModule": true
+  },
+  "exclude": [
+    "node_modules",
+    "raydium-sdk-V2-demo"
+  ],
+  "include": ["Pool Bundler", "Pool Bundler/bundlerFinished.ts", "createWallets.ts", "Pool Bundler/configTests.ts", "Pool Bundler/bundlerTests.ts", "Wallet Manager/walletCleaner.ts", "Wallet Manager/convertKeys.ts", "Wallet Manager/multiSender.ts", "Wallet Manager/multisenderManyToOne.ts", "PublicKeysFinder.ts", "Wallet Manager/solanaSender.ts", "Wallet Manager/tokenChecker.ts", "Wallet Manager"]
+}
